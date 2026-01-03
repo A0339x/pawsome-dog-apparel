@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Size Guide — Pawsome</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Pawsome</a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="size-guide.html" class="nav-link active">Size Guide</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+                    </svg>
+                    <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Size Guide Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Size Guide</h1>
+            <p class="page-subtitle">Find the perfect fit for your furry friend</p>
+        </div>
+    </section>
+
+    <!-- Size Guide Content -->
+    <section class="size-guide-section">
+        <div class="container">
+            <!-- How to Measure -->
+            <div class="measure-guide">
+                <h2>How to Measure Your Dog</h2>
+                <p class="measure-intro">For the best fit, measure your dog while they're standing in a relaxed position. Use a soft measuring tape and follow these steps:</p>
+
+                <div class="measure-grid">
+                    <div class="measure-card">
+                        <div class="measure-number">1</div>
+                        <h3>Neck</h3>
+                        <p>Measure around the base of the neck where the collar normally sits. You should be able to fit two fingers between the tape and your dog's neck.</p>
+                    </div>
+                    <div class="measure-card">
+                        <div class="measure-number">2</div>
+                        <h3>Chest</h3>
+                        <p>Measure the widest part of the chest, usually just behind the front legs. This is the most important measurement for coats.</p>
+                    </div>
+                    <div class="measure-card">
+                        <div class="measure-number">3</div>
+                        <h3>Back Length</h3>
+                        <p>Measure from the base of the neck (where the collar sits) to the base of the tail. Keep the tape along the spine.</p>
+                    </div>
+                </div>
+
+                <div class="measure-diagram">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&q=80" alt="Dog measurement diagram">
+                    <div class="diagram-note">
+                        <p><strong>Pro Tip:</strong> If your dog is between sizes, we recommend sizing up for a more comfortable fit. Our coats have adjustable straps for fine-tuning.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coat Size Chart -->
+            <div class="size-chart-container">
+                <h2>Dog Coat Size Chart</h2>
+                <div class="size-table-wrapper">
+                    <table class="size-table">
+                        <thead>
+                            <tr>
+                                <th>Size</th>
+                                <th>Neck (in)</th>
+                                <th>Chest (in)</th>
+                                <th>Back Length (in)</th>
+                                <th>Weight (lbs)</th>
+                                <th>Typical Breeds</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>XS</strong></td>
+                                <td>8-10"</td>
+                                <td>12-16"</td>
+                                <td>8-10"</td>
+                                <td>3-8 lbs</td>
+                                <td>Chihuahua, Yorkie, Toy Poodle</td>
+                            </tr>
+                            <tr>
+                                <td><strong>S</strong></td>
+                                <td>10-12"</td>
+                                <td>16-20"</td>
+                                <td>10-14"</td>
+                                <td>8-15 lbs</td>
+                                <td>Pomeranian, Shih Tzu, Maltese</td>
+                            </tr>
+                            <tr>
+                                <td><strong>M</strong></td>
+                                <td>12-16"</td>
+                                <td>20-26"</td>
+                                <td>14-18"</td>
+                                <td>15-35 lbs</td>
+                                <td>Beagle, Cocker Spaniel, French Bulldog</td>
+                            </tr>
+                            <tr>
+                                <td><strong>L</strong></td>
+                                <td>16-20"</td>
+                                <td>26-32"</td>
+                                <td>18-22"</td>
+                                <td>35-55 lbs</td>
+                                <td>Border Collie, Australian Shepherd, Boxer</td>
+                            </tr>
+                            <tr>
+                                <td><strong>XL</strong></td>
+                                <td>20-24"</td>
+                                <td>32-38"</td>
+                                <td>22-26"</td>
+                                <td>55-80 lbs</td>
+                                <td>Golden Retriever, Labrador, Husky</td>
+                            </tr>
+                            <tr>
+                                <td><strong>XXL</strong></td>
+                                <td>24-28"</td>
+                                <td>38-44"</td>
+                                <td>26-30"</td>
+                                <td>80-110 lbs</td>
+                                <td>German Shepherd, Rottweiler, Bernese Mountain Dog</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Collar Size Chart -->
+            <div class="size-chart-container">
+                <h2>Dog Collar Size Chart</h2>
+                <div class="size-table-wrapper">
+                    <table class="size-table">
+                        <thead>
+                            <tr>
+                                <th>Size</th>
+                                <th>Neck (in)</th>
+                                <th>Width (in)</th>
+                                <th>Typical Breeds</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>XS</strong></td>
+                                <td>8-10"</td>
+                                <td>0.5"</td>
+                                <td>Chihuahua, Yorkie, Toy Poodle</td>
+                            </tr>
+                            <tr>
+                                <td><strong>S</strong></td>
+                                <td>10-14"</td>
+                                <td>0.75"</td>
+                                <td>Pomeranian, Shih Tzu, Dachshund</td>
+                            </tr>
+                            <tr>
+                                <td><strong>M</strong></td>
+                                <td>14-18"</td>
+                                <td>1"</td>
+                                <td>Beagle, Cocker Spaniel, French Bulldog</td>
+                            </tr>
+                            <tr>
+                                <td><strong>L</strong></td>
+                                <td>18-22"</td>
+                                <td>1"</td>
+                                <td>Border Collie, Boxer, Standard Poodle</td>
+                            </tr>
+                            <tr>
+                                <td><strong>XL</strong></td>
+                                <td>22-26"</td>
+                                <td>1.25"</td>
+                                <td>Golden Retriever, Labrador, Husky</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- FAQ -->
+            <div class="size-faq">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <h3>What if my dog is between sizes?</h3>
+                        <p>We always recommend sizing up. Our coats feature adjustable straps and closures that allow you to achieve a snug fit even if the garment is slightly larger.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How should the coat fit?</h3>
+                        <p>The coat should allow your dog to move freely without restriction. You should be able to slide your flat hand between the coat and your dog's body. The coat should cover the back without extending past the base of the tail.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Can I exchange for a different size?</h3>
+                        <p>Absolutely! We offer free size exchanges within 30 days of purchase. The item must be unworn with tags attached. Simply contact our customer service team to arrange an exchange.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Do you offer custom sizing?</h3>
+                        <p>For dogs with unique proportions, we offer custom sizing on select styles. Please contact us with your dog's measurements and we'll be happy to discuss options.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Need Help -->
+            <div class="size-help">
+                <h2>Still Need Help?</h2>
+                <p>Our team is here to help you find the perfect fit. Send us your dog's measurements and a photo, and we'll recommend the best size.</p>
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Pawsome</a>
+                    <p>Premium dog coats and collars, crafted with love for your best friend.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html?category=coats">Dog Coats</a></li>
+                        <li><a href="shop.html?category=collars">Dog Collars</a></li>
+                        <li><a href="size-guide.html">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pawsome. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be injected by JavaScript -->
+        </div>
+        <div class="cart-empty" id="cartEmpty">
+            <p>Your cart is empty</p>
+            <a href="shop.html" class="btn btn-primary">Start Shopping</a>
+        </div>
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <p class="cart-note">Shipping calculated at checkout</p>
+            <button class="btn btn-primary btn-full">Proceed to Checkout</button>
+        </div>
+    </aside>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

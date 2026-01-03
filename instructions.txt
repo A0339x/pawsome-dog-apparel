@@ -1,0 +1,175 @@
+🐕 Claude Code Prompt — Modern Dog Coats & Collars Website
+
+Role:
+You are a senior frontend engineer and product designer. Your task is to build a luxury-feeling, modern e-commerce website for selling dog coats and dog collars.
+
+The brand should feel:
+
+Premium but friendly
+
+Modern, clean, and minimal
+
+Warm, cozy, and high-quality
+
+Design-forward (Apple / Shopify-Plus tier polish)
+
+🧭 Core Requirements
+Pages to Build
+
+Home
+
+Shop
+
+Dog Coats
+
+Dog Collars
+
+Product Detail Page
+
+About
+
+Size Guide
+
+Contact
+
+Cart / Checkout UI (frontend only)
+
+🎨 Design Direction
+
+Aesthetic: Modern, minimal, premium
+
+Style: Soft luxury, Scandinavian / Apple-like polish
+
+Color palette:
+
+Warm neutrals (cream, sand, soft gray)
+
+Accent colors: forest green, charcoal, muted copper
+
+Typography:
+
+Headings: modern serif or elegant sans-serif
+
+Body: clean sans-serif
+
+Spacing: Generous white space
+
+UI style: Subtle glass / frosted cards where appropriate
+
+✨ Interactions & Motion
+
+Add tasteful micro-interactions:
+
+Smooth page transitions
+
+Product cards gently lift on hover
+
+Soft glow or border highlight on hover
+
+Image crossfade on product hover
+
+Button press animations
+
+Smooth cart open/close animation
+
+Animations should be subtle, fast, and elegant — no gimmicks.
+
+🛍️ Product Features
+
+Product grid with:
+
+Image
+
+Name
+
+Price
+
+Size options
+
+Color swatches
+
+Product detail page:
+
+Image gallery
+
+Size selector
+
+Color selector
+
+Description
+
+Materials & care
+
+Add to cart
+
+Size guide modal or page with dog measurements
+
+Use placeholder product data (JSON or JS objects).
+
+📱 Responsiveness
+
+Fully responsive
+
+Mobile-first
+
+Touch-friendly buttons
+
+Mobile cart drawer
+
+Optimized product grids for mobile
+
+🧑‍💻 Technical Instructions
+
+Build with:
+
+HTML, modern CSS, and vanilla JavaScript (or React if you think it’s cleaner)
+
+No backend required
+
+No payment processing (UI only)
+
+Use semantic HTML
+
+Clean, well-commented code
+
+Modular structure
+
+Ready to deploy as a static site (Cloudflare Pages / Vercel / Netlify)
+
+🖼️ Assets
+
+Use stock dog images (placeholder URLs)
+
+Use consistent product photography style
+
+Use neutral backgrounds for products
+
+🧠 Extra Polish (Important)
+
+Sticky header with blur on scroll
+
+Elegant hero section with large typography
+
+Lifestyle photography sections
+
+Trust indicators (quality materials, handcrafted, weather-resistant, etc.)
+
+Footer with minimal branding and links
+
+Dark mode toggle (optional but appreciated)
+
+📦 Deliverables
+
+Full folder structure
+
+All files included
+
+Ready-to-run static website
+
+Clear instructions at the top on how to open locally
+
+🎯 Goal
+
+This website should look like something that could easily sell premium dog apparel at $80–$150 per item and feel trustworthy, cozy, and high-end.
+
+Take creative initiative where appropriate, but stay aligned with this vision.
